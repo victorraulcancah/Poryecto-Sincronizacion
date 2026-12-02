@@ -34,6 +34,7 @@
             "assets": [
               "src/favicon.ico",
               "src/Politica_Privacidad_7POWER_DSP.pdf",
+              "src/politica-privacidad.html",
               "src/assets"
             ],
             "styles": [
